@@ -2,8 +2,7 @@ Velkommen til vår lille code-golf konkurranse!
 
 Reglene for konkurransen er veldig enkle, og de er som følger:
 * Du kan løse alle oppgaver i det språket du vil, med mindre oppgaven spesifiserer noe annet.
- * Koden, lengden på koden og resultat må kunne verifiseres.
-* Om oppgaven sier at man skal ha input av noe slag så kan du velge å skrive kode som tar inn input, eller kode som har hardkodet det inputen skal være. Stort sett er det 'billigere' å ta input, men det er opp til deg. Om du hardkoder input må det kunne endres lett, da vi vil teste hver løsning med flere input.
+  * Koden, lengden på koden og resultat må kunne verifiseres.
 * Vi er ute etter metoder/kodesnutter som løser en oppgave i seg selv, men du trenger for eksempel ikke skrive en main metode for et Java-program eller lignende. Det er nok at det er tydelig at det er metoden/snutten som gjør arbeidet, og at koden kan testes.
 * Vi bruker klassisk code-golf regler, så korteste kode i antall tegn er best. Whitespace, tabs og linjeskift telles.
 * Det er kun den siste gyldige løsningen som teller.
