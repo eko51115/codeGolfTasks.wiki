@@ -1,5 +1,3 @@
-print first x fibonnaci : X as input, x is an integer
-
 Fibonnaci
 
 Skriv ut de x første tallene i Fibonacci-rekken. X er input i form av et heltall.
