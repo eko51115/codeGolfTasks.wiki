@@ -4,6 +4,7 @@ Reglene for konkurransen er veldig enkle, og de er som følger:
 * Du kan løse alle oppgaver i det språket du vil, med mindre oppgaven spesifiserer noe annet.
   * Koden, lengden på koden og resultat må kunne verifiseres.
 * Vi er ute etter metoder/kodesnutter som løser en oppgave i seg selv, men du trenger for eksempel ikke skrive en main metode for et Java-program eller lignende. Det er nok at det er tydelig at det er metoden/snutten som gjør arbeidet, og at koden kan testes.
+  * Import statements er 'gratis' (altså blir de ikke telt mot lengden på koden) forutsatt at du importerer fra standard-biblioteker.
 * Vi bruker klassisk code-golf regler, så korteste kode i antall tegn er best. Whitespace, tabs og linjeskift telles.
 * Det er kun den siste gyldige løsningen som teller.
 
