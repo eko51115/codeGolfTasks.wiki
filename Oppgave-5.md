@@ -1,0 +1,1 @@
+print 'code golf' shifted by x, without shifting the whitespace : X as input, x is an integer: bonus for handling x greater than 26
