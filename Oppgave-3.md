@@ -1,0 +1,1 @@
+Palindrome verification, if x is a palindrome, return the sum of its components, otherwise return -1 : X as input, x is an integer
