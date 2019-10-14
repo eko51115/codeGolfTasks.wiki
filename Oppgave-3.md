@@ -1,1 +1,12 @@
-Palindrome verification, if x is a palindrome, return the sum of its components, otherwise return -1 : X as input, x is an integer
+Palindrom-verifikasjon
+
+Skriv kode som tar inn et heltall som input, og returnerer summen av heltallets komponenter om det er et palindrom, men returnerer -1 om det ikke er et palindrom.
+
+Eksempler:
+* Input 808 : Output 16
+* Input 123321 : Output 12
+* Input 123 : Output -1
+
+Valgfritt:
+* Koden kan behandle 1-siffer-tall enten som palindrom eller ei, hva enn som er enklest.
+* Inget behov for å håndtere negative tall.
