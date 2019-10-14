@@ -1,0 +1,1 @@
+Print 'Code Golf' where you are only allowed to use 3 of the letters in 'CcOoDdEeGgOoLlFf' in your code: No input : Bonus, use none of the characters
