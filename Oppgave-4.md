@@ -1,0 +1,1 @@
+print first x fibonnaci : X as input, x is an integer
