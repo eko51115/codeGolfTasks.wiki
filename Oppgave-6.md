@@ -1,0 +1,1 @@
+coin flip, 50ish% chance to print true or false (1 or 0 allowed) : No input
