@@ -1,0 +1,1 @@
+Interleave two strings ("Code" "Golf" -> "CGoodlef", "Hey" "Everybody" -> "HEevyerybody" : List of strings, or two strings, comma separated string etc. as input
