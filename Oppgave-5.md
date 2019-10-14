@@ -1,1 +1,13 @@
-print 'code golf' shifted by x, without shifting the whitespace : X as input, x is an integer: bonus for handling x greater than 26
+Returner eller print 'code golf' hvor alle tegnene er flyttet x steg. X er et heltall.
+Oppgaven forholder seg kun til små bokstaver og kun til det engelske alfabet.
+
+Kriterium:
+* Whitespacet må beholdes
+
+Eksempler:
+* x = 1 : output 'dpef hpmg'
+* x = 5 : output 'htij ltqk'
+
+Bonus:
+* Håndter x > 26
+  * x = 27 : output 'dpef hpmg'
