@@ -4,5 +4,9 @@ Kriterium:
 * Du har kun lov til å bruke 3 av disse tegnene i koden din: 'CcOoDdEeGgOoLlFf'
   * Alle andre tegn er tillatt.
 
+Eksempler:
+* Gyldig kode 'abcde()[192}' : da dette kun inkluderer 3 av tegnene listet over; 'cde'
+* Ugyldig kode 'abcdeE()[192}' : da dette inkluderer 4 av tegnene listet over; 'cdeE'
+
 Bonus:
 * Ikke bruk noen av tegnene i: 'CcOoDdEeGgOoLlFf'
