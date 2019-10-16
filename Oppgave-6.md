@@ -3,7 +3,7 @@ Vev sammen to strenger
 Skrive kode som aksepterer to strenger som input, og returnerer eller printer en sammenveving av disse strengene.
 
 Kriterium:
-* Resultatet bruker 1. tegn fra 1. streng, deretter 1. tegn fra 2. string, deretter 2. tegn fra 1. streng osv.
+* Resultatet bruker første tegn fra streng 1, deretter første tegn fra streng 2, deretter andre tegn fra streng 1 osv.
 
 Eksempler:
 * Input 'Code' 'Golf' : Output 'CGoodlef'
