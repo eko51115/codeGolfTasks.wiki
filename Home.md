@@ -2,7 +2,7 @@ Velkommen til vår lille code-golf konkurranse!
 
 Reglene for konkurransen er veldig enkle, og de er som følger:
 * Alle oppgaver løses i https://www.jdoodle.com/online-java-compiler.
-* Når vi verifiserer koden vil vi også sjekke lengden, så da kan koden kopierer til et verktøy som kan telle tegn (notepadd++ f.eks).
+* Når vi verifiserer koden vil vi også sjekke lengden, så da kan koden kopieres til et verktøy som kan telle tegn (notepad++ f.eks).
 * Vi bruker klassisk code-golf regler, så korteste kode i antall tegn er best. Whitespace, tabs og linjeskift telles.
 * Det er kun den siste gyldige løsningen som teller.
 
