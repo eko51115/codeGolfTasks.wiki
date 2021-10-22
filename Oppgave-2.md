@@ -10,3 +10,7 @@ Eksempler:
 Valgfritt:
 * Koden kan behandle 1-siffer-tall enten som palindrom eller ei, hva enn som er enklest.
 * Inget behov for å håndtere negative tall.
+
+Bonus:
+* Koden må også håndtere desimaltall. Tall er palindrom uavhengig av posisjonen til kommaet.
+* 12,321 er å regne som et palindrom.
