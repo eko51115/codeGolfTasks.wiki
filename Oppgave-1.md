@@ -11,4 +11,4 @@ Eksempler:
 * Ugyldig kode 'abcdeE()[192}' : da dette inkluderer 4 av tegnene listet over; 'cdeE'
 
 Bonus:
-* Ikke bruk noen av tegnene i: 'CcOoDdEeGgOoLlFf'
+* Bruk maks. 1 av tegnene i: 'CcOoDdEeGgOoLlFf'
