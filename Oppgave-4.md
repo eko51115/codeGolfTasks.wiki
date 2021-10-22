@@ -1,8 +1,8 @@
-Returner eller print 'code golf' hvor alle tegnene er flyttet x steg. X er et heltall.
+Skriv ut 'code golf' hvor alle tegnene er flyttet x steg. X er et heltall.
 Oppgaven forholder seg kun til små bokstaver og kun til det engelske alfabet.
 
 Kriterium:
-* Whitespacet må beholdes
+* Whitespacet i 'code golf' må beholdes
 
 Eksempler:
 * x = 1 : output 'dpef hpmg'
