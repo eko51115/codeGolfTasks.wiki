@@ -1,6 +1,6 @@
 Palindrom-verifikasjon
 
-Skriv kode som tar inn et heltall som input, og returnerer summen av heltallets komponenter om det er et palindrom, men returnerer -1 om det ikke er et palindrom.
+Skriv kode som tar inn et heltall som input, og printer summen av heltallets komponenter om det er et palindrom, men printer -1 om det ikke er et palindrom.
 
 Eksempler:
 * Input 808 : Output 16
