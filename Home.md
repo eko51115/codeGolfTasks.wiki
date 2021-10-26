@@ -2,14 +2,16 @@ Velkommen til vår lille code-golf konkurranse!
 
 Reglene for konkurransen er veldig enkle, og de er som følger:
 * Alle oppgaver løses i https://www.jdoodle.com/online-java-compiler.
-* Når vi verifiserer koden vil vi også sjekke lengden, så da kan koden kopieres til et verktøy som kan telle tegn (notepad++ f.eks).
+* Når vi verifiserer koden vil vi også sjekke lengden, så da kan koden kopieres til et verktøy som kan telle tegn (notepad++, sublime etc.).
 * Vi bruker klassisk code-golf regler, så korteste kode i antall tegn er best. Whitespace, tabs og linjeskift telles.
+* Tegn for class og main metode telles også, men dette er et problem delt av alle ;)
+* For oppgaver med input skal de gis via args i main metoden.
 * Det er kun den siste gyldige løsningen som teller.
 
 Poengsystem:
 * Du får 1 poeng for hver oppgave du har én verifisert løsning.
 * Du får 1 poeng for hver oppgave du har den korteste løsningen for.
-* Du får 1 poeng for hvert bonuskriterium oppnådd.
+* Du får 1 poeng for hvert bonuskriterium oppnådd. Ikke alle oppgaver har bonus.
 
 Tips:
 * Noen oppgaver er enklere enn andre, gå over oppgavene i starten for å se hvilke du tror er enklest.
