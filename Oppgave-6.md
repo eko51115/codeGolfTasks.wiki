@@ -12,4 +12,4 @@ Eksempler:
 Bonus:
 * Håndter et vilkårlig antall strenger.
 * Eksempel:
- * Input ["Dette","er","mange","strenger"] : Output "Demserattnrtgeeenger"
+ ** Input ["Dette","er","mange","strenger"] : Output "Demserattnrtgeeenger"
