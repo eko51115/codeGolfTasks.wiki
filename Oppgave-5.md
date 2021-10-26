@@ -6,6 +6,3 @@ Vi vil teste koden tilstrekkelig mange ganger for å teste at koden faktisk skri
 
 Valgfritt:
 * Man kan skrive ut 1 og 0 i stedet for 'true' og 'false' respektivt.
-
-Bonus:
-* 
