@@ -2,6 +2,9 @@ Myntkast
 
 Skriv kode som mer eller mindre "tilfeldig" skriver ut 'true' eller 'false'.
 
+Kriterium:
+* Oppgaven har ingen input
+
 Vi vil teste koden tilstrekkelig mange ganger for å teste at koden faktisk skriver ut begge alternativene.
 
 Valgfritt:
