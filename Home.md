@@ -5,6 +5,7 @@ Reglene for konkurransen er veldig enkle, og de er som følger:
 * Når vi verifiserer koden vil vi også sjekke lengden, så da kan koden kopieres til et verktøy som kan telle tegn (notepad++, sublime etc.).
 * Vi bruker klassisk code-golf regler, så korteste kode i antall tegn er best. Whitespace, tabs og linjeskift telles.
 * Tegn for class og main metode telles også, men dette er et problem delt av alle ;)
+* Om man bruker imports så teller tegnene i import statementen også.
 * For oppgaver med input skal de gis via args i main metoden.
 * Det er kun den siste gyldige løsningen som teller.
 
