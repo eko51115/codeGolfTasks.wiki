@@ -10,7 +10,7 @@ Reglene for konkurransen er veldig enkle, og de er som følger:
 * Det er kun den siste gyldige løsningen som teller.
 
 Poengsystem:
-* Du får 1 poeng for hver oppgave du har én verifisert løsning.
+* Du får 1 poeng for hver oppgave du har en verifisert løsning for.
 * Du får 1 poeng for hver oppgave du har den korteste løsningen for.
 * Du får 1 poeng for hvert bonuskriterium oppnådd. Ikke alle oppgaver har bonus.
 
