@@ -1,4 +1,4 @@
-Skriv ut 'code golf' hvor alle tegnene er flyttet x steg. X er et heltall.
+Skriv ut 'code golf' hvor alle tegnene er flyttet x steg. X er input til programmet og er et heltall.
 Oppgaven forholder seg kun til små bokstaver og kun til det engelske alfabet.
 
 Kriterium:
