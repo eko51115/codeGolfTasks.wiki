@@ -3,6 +3,7 @@ Skriv ut 'Code Golf'.
 Kriterium: 
 * Du har kun lov til å bruke 3 av disse tegnene i koden din: 'CcOoDdEeGgOoLlFf'
   * Alle andre tegn er tillatt.
+  * Gjentatt bruk av samme tegn er tillatt, men uppercase og lowercase er ansett som forskjellige tegn
 * Tegnene i oppsett av class og main metode er ikke inkludert i denne begrensningen, men de teller som vanlig mot antall tegn i løsningen.
 * Denne oppgaven har ingen input.
 
