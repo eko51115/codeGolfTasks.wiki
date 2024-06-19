@@ -3,7 +3,6 @@ Oppgaven forholder seg kun til små bokstaver og kun til det engelske alfabet.
 
 Kriterium:
 * Whitespacet i 'code golf' må beholdes
-* Oppgaven har input via args
 
 Eksempler:
 * x = 1 : output 'dpef hpmg'
